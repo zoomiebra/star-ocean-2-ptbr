@@ -1,0 +1,14 @@
+# Imagens de disco originais, compiladas e saves (NUNCA subir para o GitHub!)
+iso_original/
+trabalho/*.bin
+trabalho/*.cue
+trabalho/*.sav
+release/
+textos_extraidos/
+scripts/*.exe
+*.exe
+*.bin
+*.cue
+*.ppf
+*.zip
+*.sav

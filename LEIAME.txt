@@ -1,0 +1,76 @@
+================================================================
+Star Ocean: The Second Story (PS1) - Traducao PT-BR v0.9 (Beta)
+SOMENTE DISCO 1 (Campanha de Expel) - Versao Parcial
+Responsavel: ZoomieBRA
+================================================================
+
+AVISO IMPORTANTE:
+Esta NAO e a versao final/completa do jogo. Esta versao Beta
+contempla SOMENTE O DISCO 1 (Planeta Expel completo) + 100% dos
+menus, itens, especialidades, descricoes e textos de batalha.
+O Disco 2 (Energy Nede) sera lancado em atualizacao futura.
+
+----------------------------------------------------------------
+O QUE ESTA TRADUZIDO NESTA VERSAO (v0.9 Beta - Disco 1):
+----------------------------------------------------------------
+- Novo Jogo, Opcoes, Bios dos personagens e Cartao de Memoria: 100%
+- Menus, Lojas, Equipamentos, Especialidades e Itens (15 arquivos): 100%
+- Descricoes de todas as 63 magias e todos os 1.016 itens: 100%
+- Batalha (mensagens, comandos, golpes, magias, itens e IA): 100%
+- Mensagens compartilhadas (baus, furto, saldo, placas): 100%
+- Dialogos da historia do Disco 1 (Prologo + Capitulos 1, 2, 3 e
+  final de Expel: Arlia, Floresta Shingo, Salva, Cross, Clik,
+  Mars, Herlie, Hilton, Linga, Universidade, Lacour, Torneio das
+  Armas, Linha de Frente, Ruinas de Hoffmann, Palacio da Montanha,
+  Montanhas Lasgus, Santuario de Linga, Torre de Eluria e Calnus): 100%
+- Fonte VWF 12px com 28 acentos PT-BR (a a a a e e i o o o u u c...)
+- Patch nativo em ASM MIPS no motor de quebra de linha (word-wrap)
+  para reconhecer acentos PT-BR e hifens sem quebrar palavras no meio.
+
+----------------------------------------------------------------
+IMAGEM NECESSARIA (VERSAO AMERICANA - SCUS-94421):
+----------------------------------------------------------------
+Star Ocean - The Second Story (USA) (Disc 1) em formato .bin/.cue
+(MODE2/2352, uma faixa).
+
+Disco 1 original (556.320.912 bytes):
+  CRC32: 473E2523
+  MD5:   c560c795e534261f4a0df5c98099f905
+  SHA-1: ccd092233b353d2aa7bb80ecdb2b76f456430b41
+
+Disco 1 depois do patch (556.320.912 bytes):
+  CRC32: B9CF7CB1
+  MD5:   0de2ec2b8d489c15a1dc737c8d612ea4
+  SHA-1: be31d53e028e7d4768cb520461f91915ffe2ffab
+
+Patch PPF 3.0 (43.960.107 bytes):
+  Arquivo: Star_Ocean_The_Second_Story_Disc1_PTBR_v0.9_Beta.ppf
+  CRC32: 392F3C4B
+  MD5:   6e36a494188ca7225e69afa78dcbf981
+  SHA-1: 716912d658e5391b323c38c787d585b638fc2fa1
+
+----------------------------------------------------------------
+COMO APLICAR O PATCH:
+----------------------------------------------------------------
+1. Faca uma copia de seguranca do seu arquivo .bin original do Disco 1.
+2. Aplique o arquivo "Star_Ocean_The_Second_Story_Disc1_PTBR_v0.9_Beta.ppf"
+   sobre o .bin original usando:
+   - Rom Patcher JS (no navegador): https://www.marcrobledo.com/RomPatcher.js/
+   - Ou PPF-O-Matic 3.0 (Windows).
+3. Mantenha o arquivo .cue original apontando para o .bin patcheado
+   e abra o .cue no seu emulador (testado no DuckStation).
+
+DICA SOBRE SAVES:
+- Saves de Memory Card da versao americana funcionam normalmente.
+- Evite carregar Save States criados antes do patch (eles guardam
+  o codigo/texto antigo na RAM do PS1 e podem mostrar quebras de
+  linha ou textos da versao anterior). Carregue pelo Memory Card!
+
+----------------------------------------------------------------
+REPOSITORIO E REPORTAR BUGS:
+----------------------------------------------------------------
+https://github.com/zoomiebra/star-ocean-2-ptbr
+
+Star Ocean: The Second Story pertence a Square Enix / tri-Ace.
+Traducao feita de fa para fa, sem fins lucrativos.
+Nenhum arquivo protegido por direitos autorais e distribuido.
