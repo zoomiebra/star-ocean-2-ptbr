@@ -1,4 +1,4 @@
-# Star Ocean: The Second Story (PS1) — Tradução PT-BR (v0.9 Beta — Somente Disco 1)
+# Star Ocean: The Second Story (PS1) — Tradução PT-BR (v0.9.1 Beta — Somente Disco 1)
 
 > **Aviso importante:** Esta é uma **versão Beta parcial** que contempla **somente o Disco 1 (campanha completa do Planeta Expel)** + 100% dos menus, itens, especialidades, descrições e batalha. O **Disco 2 (Energy Nede)** ainda está em desenvolvimento e será lançado futuramente.
 
@@ -35,9 +35,9 @@ Disco 1 original (556.320.912 bytes)
   SHA-1: ccd092233b353d2aa7bb80ecdb2b76f456430b41
 
 Disco 1 depois do patch (556.320.912 bytes)
-  CRC32: B9CF7CB1
-  MD5:   0de2ec2b8d489c15a1dc737c8d612ea4
-  SHA-1: be31d53e028e7d4768cb520461f91915ffe2ffab
+  CRC32: 170C6074
+  MD5:   962005a3efdef1eb1c22aa0a9ef08053
+  SHA-1: 0f7d53673d971c61a5c189fc8583d78c2069d179
 ```
 
 ## Transparência — Uso de IA
